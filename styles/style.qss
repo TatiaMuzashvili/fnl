@@ -1,0 +1,239 @@
+QWidget {
+    font-family: ".AppleSystemUIFont", "Segoe UI", Arial, sans-serif;
+    color: #0f172a;
+}
+
+QDialog {
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+QLineEdit,
+QComboBox {
+    padding: 8px 12px;
+    border: 2px solid #94a3b8;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #0f172a;
+    font-size: 13px;
+}
+
+QLineEdit:focus,
+QComboBox:focus {
+    border: 2px solid #3b82f6;
+    background-color: #ffffff;
+}
+
+QComboBox {
+    padding-right: 28px;
+}
+
+QComboBox::drop-down {
+    border: none;
+    background: transparent;
+    width: 25px;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid #64748b;
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: #ffffff;
+    selection-background-color: #f1f5f9;
+    selection-color: #0f172a;
+    padding: 4px;
+}
+
+QTableWidget {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    gridline-color: transparent;
+}
+
+QHeaderView::section {
+    background-color: #f8fafc;
+    color: #64748b;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 12px;
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+QTableWidget::item {
+    color: #334155;
+    font-size: 14px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+QTableWidget::item:selected {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+QPushButton {
+    background-color: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #e2e8f0;
+    color: #0f172a;
+}
+
+QPushButton[role="primary"] {
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    min-height: 28px;
+}
+
+QPushButton[role="primary"]:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+QPushButton[role="success"] {
+    background-color: #4caf50;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    min-height: 28px;
+    min-width: 76px;
+}
+
+QPushButton[role="success"]:hover {
+    background-color: #3f9142;
+    color: #ffffff;
+}
+
+QPushButton[role="danger"] {
+    background-color: #f44336;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    min-height: 28px;
+}
+
+QPushButton[role="danger"]:hover {
+    background-color: #d32f2f;
+    color: #ffffff;
+}
+
+QPushButton[role="icon"] {
+    background-color: #f1f5f9;
+    color: #64748b;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 8px;
+}
+
+QPushButton[role="icon"]:hover {
+    background-color: #e2e8f0;
+    color: #3b82f6;
+}
+
+QPushButton[role="link"] {
+    background: transparent;
+    border: none;
+    color: #1e88e5;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px;
+}
+
+QPushButton[role="link"]:hover {
+    background: transparent;
+    color: #1565c0;
+    text-decoration: underline;
+}
+
+QPushButton[role="table-action"] {
+    background-color: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+QPushButton[role="table-action"]:hover {
+    background-color: #e2e8f0;
+}
+
+QPushButton[role="table-delete"] {
+    background-color: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+QPushButton[role="table-delete"]:hover {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border-color: #fca5a5;
+}
+
+QMessageBox {
+    background-color: #ffffff;
+}
+
+QMessageBox QLabel {
+    color: #0f172a;
+    font-size: 14px;
+}
+
+QLabel[role="page-title"] {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+QLabel[role="page-subtitle"] {
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+QLabel[role="dialog-title"] {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+QLabel[role="field-label"] {
+    color: #475569;
+    font-weight: 600;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+QLabel[role="section-title"] {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+QLabel[role="muted"] {
+    color: #64748b;
+    font-size: 13px;
+}
